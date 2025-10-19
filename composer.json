@@ -1,0 +1,23 @@
+{
+    "name": "coders/phind",
+    "description": "Create, Ruin, Undo, Despair",
+    "version": "0.1.0",
+    "type": "library",
+    "license": "MIT",
+    "require-dev": {
+        "phpunit/phpunit": "^12.4",
+        "friendsofphp/php-cs-fixer": "^3.89"
+    },
+    "autoload": {
+        "psr-4": {
+            "Coders\\Phind\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Irek Kubicki",
+            "email": "irek@ixdude.com"
+        }
+    ],
+    "require": {}
+}
